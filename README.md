@@ -139,11 +139,5 @@ We welcome contributions to improve the Home Services Application. To contribute
 4. Push the branch (`git push origin feature/your-feature`).
 5. Open a Pull Request.
 
-## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-## Contact
-
-For any questions or feedback, please reach out to [your-email@example.com](mailto:your-email@example.com).
 
